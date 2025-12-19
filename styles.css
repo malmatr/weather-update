@@ -1,0 +1,129 @@
+/* Navigation */
+a {
+  color: #111;
+}
+
+ul {
+  max-width: 100%;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #ececec;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: #333;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover:not(.active) {
+  background-color: #111;
+  color: #fff;
+}
+
+.active {
+  background-color: #048caa;
+  color: #fff;
+}
+
+/* Body */
+body {
+  background: rgb(197, 190, 190);
+  color: #111;
+  padding: 4em;
+  font-family: sans-serif;
+  line-height: 1.15;
+}
+
+/* Page container */
+.page {
+  padding: 2em;
+  background: #ececec;
+  max-width: 100%;
+}
+
+/* News / Weather Section */
+.archive {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  grid-gap: 1em;
+  grid-auto-flow: dense;
+}
+
+.article {
+  text-align: center;
+  padding: 1em;
+  background: rgba(200, 200, 255, 0.3);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1), 0 20px 20px rgba(0, 0, 0, 0.05);
+}
+
+.article img {
+  max-width: 100%;
+}
+
+/* Five Day Forecast */
+.five-day {
+  text-align: center;
+  padding: 1em;
+}
+
+.article-five-day {
+  padding: 15px;
+  margin-top: 15px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1), 0 20px 20px rgba(0, 0, 0, 0.05);
+  background-color: rgba(200, 200, 255, 0.3);
+}
+
+.article-five-day img {
+  width: 100px;
+  height: 125px;
+}
+
+/* Text helpers */
+#forecastTitle {
+  text-align: center;
+}
+
+#city {
+  text-align: center;
+}
+
+#stats {
+  text-align: left;
+  float: left;
+}
+
+.temp-data {
+  margin-left: 10px;
+  display: flex;
+}
+
+.weatherIcon {
+  display: flex;
+  margin-left: 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 680px) {
+  .archive {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .article {
+    margin-bottom: 1em;
+  }
+}
